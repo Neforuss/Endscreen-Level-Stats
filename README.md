@@ -8,7 +8,7 @@ Geode mod for Geometry Dash. Adds the blue **i** level-stats button to the Level
 | Platforms | Windows, Android; macOS/iOS build via CI |
 
 ## Download
-[Releases](../../releases): pick the `.geode` matching your GD version → `<GD folder>/geode/mods/`.
+[`dist/`](dist) (or Releases): pick the `.geode` matching your GD version → `<GD folder>/geode/mods/`.
 
 ## Popup
 Total attempts, total jumps, clicks / time of best attempt, normal %, practice %, progresses. Same labels and colours as the level page.
