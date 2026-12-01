@@ -1,0 +1,21 @@
+{
+	"geode": "6.1.0",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091"
+	},
+	"id": "neforus.endscreen-stats",
+	"name": "Endscreen Level Stats",
+	"version": "v1.0.0",
+	"developer": "Neforus",
+	"description": "Adds the level stats 'i' button (attempts, jumps, clicks, time, progresses) to the level complete screen.",
+	"tags": ["interface", "utility"],
+	"settings": {
+		"auto-open": { "type": "bool", "name": "Open stats automatically", "description": "Show the stats popup when the endscreen appears.", "default": false },
+		"auto-open-delay": { "type": "float", "name": "Auto-open delay (s)", "default": 1.5, "min": 0.0, "max": 10.0 },
+		"offset-x": { "type": "float", "name": "Button X offset", "description": "Fine-tune position (units).", "default": 0.0, "min": -300.0, "max": 300.0 },
+		"offset-y": { "type": "float", "name": "Button Y offset", "default": 0.0, "min": -300.0, "max": 300.0 }
+	}
+}
